@@ -78,5 +78,5 @@ src/
 - **Mock 文件归属**：Mock 假数据应统一存放在 `src/mock/modules/` 目录下，由全局 Mock 机制进行拦截。**禁止**在 `src/api/` 目录或对应视图文件夹中直接编写和按需导入 Mock 逻辑。
 - **无需处理 Code/Msg 包装**：全局 Axios 拦截器 (`src/api/interceptor.ts`) 已经统一处理了 `{ code, msg, data }` 的外层包装。接口成功时会直接剥离并返回内部的 `data` 数据，失败时自动拦截并抛出错误（`Promise.reject`）。因此：
   - API 类型定义和 Mock 函数返回值中**禁止**包含 `code` 和 `msg` 结构，直接声明和返回实际的数据。
-  - Vue 视图层调用接口时，**禁止**写 `if (res.code === 200)` 等判断，直接使用 `try...catch` 结构，`await` 无抛错即代表成功。
+  - Vue 视图层调用接口时，**禁止**写 `if (res.code === 0)` 等判断，直接使用 `try...catch` 结构，`await` 无抛错即代表成功。
   - 若某个接口需要页面自行处理失败（例如展示不同的交互或读取服务端完整响应），可在请求配置中传入 `manualError: true`。此时拦截器不会弹出全局错误提示，而是 `reject(new ApiError(res))`；页面 `catch` 后可通过 `error.raw` 拿到服务端返回的完整对象（含 `code`、`msg`、`data` 等）。未标记的请求保持原有行为不变。

@@ -171,8 +171,8 @@ axios.interceptors.response.use(
         : authorization;
       userStore.setToken(tokenValue);
     }
-    // 业务成功判定：python-system 信封 code === 200；兼容历史 code === 0
-    const isSuccess = res.code === 0 || res.code === 200;
+    // 业务成功判定：统一信封 code === 0
+    const isSuccess = res.code === 0;
     if (isSuccess) {
       return {
         ...response,
