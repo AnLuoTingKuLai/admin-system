@@ -1,0 +1,153 @@
+.ad-table-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+
+  .ad-table-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+
+    &:empty {
+      display: none;
+    }
+
+    &__left {
+      flex: 1;
+      min-width: 0;
+    }
+
+    &__right {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+  }
+
+  .ad-table-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ad-table {
+    flex: 1;
+    overflow: hidden;
+  }
+}
+
+.ad-table {
+  // 收紧列间距：Arco 默认左右 16px → 6px（上下保持各 size 原值）
+  .arco-table .arco-table-cell {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  // 展开行内嵌套表：负 margin 需与单元格左右 padding 对齐，避免错位
+  .arco-table .arco-table-tr-expand .arco-table-td .arco-table {
+    margin-left: -6px;
+    margin-right: -6px;
+  }
+
+  // 可编辑行内编辑态：左右 padding 与单元格保持一致
+  .arco-table .arco-table-editable-row .arco-table-cell-wrap-value {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  .ad-table-pagination-total {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    font-size: var(--ad-font-size-helper);
+    line-height: var(--ad-line-height-helper);
+    color: var(--color-text-3);
+  }
+
+  .ad-table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .ad-table-empty {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    width: var(--ad-table-empty-width, 100%);
+
+    // 空白态 / 失败态：手动挂图后统一图片尺寸
+    .ad-table-empty__no-search-result,
+    .ad-table-empty__error {
+      .arco-empty-image {
+        display: flex;
+        justify-content: center;
+
+        img {
+          width: 100px;
+          max-width: 100%;
+          height: auto;
+        }
+      }
+    }
+
+    // 加载失败态：文案色与空白态区分
+    .ad-table-empty__error {
+      .arco-empty-description {
+        color: var(--color-text-2);
+      }
+    }
+  }
+
+  // 表头字段注释：标题文字下划虚线，悬浮标题触发气泡提示
+  .ad-table-column__titleTip {
+    display: inline-block;
+    cursor: default;
+    border-bottom: 1px dashed var(--color-border-3);
+  }
+
+  // 表头字段注释（默认）：标题文字 + 问号图标，悬浮触发气泡提示
+  .ad-table-column__titleText {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .ad-table-column__titleIcon {
+    margin-left: 4px;
+    font-size: 14px;
+    color: var(--color-text-3);
+    cursor: pointer;
+  }
+
+  // 提高优先级，覆盖外部（如 vitepress .vp-doc a）对操作列链接的样式影响
+  .ad-table-actions {
+    .arco-link {
+      color: rgb(var(--link-6));
+      text-decoration: none;
+    }
+
+    .arco-link-status-success {
+      color: rgb(var(--success-6));
+    }
+
+    .arco-link-status-warning {
+      color: rgb(var(--warning-6));
+    }
+
+    .arco-link-status-danger {
+      color: rgb(var(--danger-6));
+    }
+
+    // 置灰按钮用文本禁用色（需高于上面的状态色覆盖；勿用 link-light，否则仍偏蓝）
+    .arco-link.arco-link-disabled {
+      color: var(--color-text-4);
+    }
+  }
+}

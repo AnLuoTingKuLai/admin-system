@@ -1,0 +1,94 @@
+{
+  "eslint.enable": true,
+  "eslint.format.enable": true,
+  "eslint.validate": [
+    "javascript",
+    "typescript",
+    "vue",
+    "javascriptreact",
+    "json",
+    "html"
+  ],
+  "eslint.run": "onType", // 建议改成 "onSave"，更稳定且性能好
+  // 让 VSCode 按项目的 eslint 配置来走
+  "eslint.useESLintClass": true,
+  "eslint.experimental.useFlatConfig": true,
+  "prettier.enable": false, // 关闭 Prettier 自动格式化，避免冲突
+  "volar.formatting.enable": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+    // "source.fixAll.eslint": true // 建议改成 true 而非 "explicit"，避免一些自动修复没生效
+  },
+  "editor.formatOnSave": false,
+  "editor.tabSize": 2,
+  // 換行
+  "editor.wordWrap": "on",
+  "[vue]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  // js 文件使用 eslint 格式化
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "editor.cursorStyle": "line-thin",
+  "editor.formatOnType": false, // 键入一行后是否自动格式化该行
+  "editor.formatOnPaste": false, // 是否自动格式化粘贴的内容
+  "files.associations": {
+    "*.cjson": "jsonc",
+    "*.wxss": "css",
+    "*.wxs": "javascript"
+  },
+  "emmet.includeLanguages": {
+    "wxml": "html",
+    "vue-html": "html",
+    "javascript": "javascriptreact"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "typescript.updateImportsOnFileMove.enabled": "never",
+  // 字體大小
+  // "editor.fontSize": 15,
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.history": true,
+    "**/.vscode": true,
+    "**/nbproject": true,
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/tmp": true,
+    "**/bower_components": true
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/tmp/**": true,
+    "**/bower_components/**": true,
+    "**/dist/**": true
+  },
+}

@@ -1,0 +1,46 @@
+// 演示页面通用样式：分区、标题、行、值展示、操作区
+// 全局类（demo- 前缀），各演示子页自行引入
+
+.demo-section + .demo-section {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--color-neutral-3);
+}
+
+.demo-section-title {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-1);
+}
+
+.demo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.demo-label {
+  flex-shrink: 0;
+  font-size: 14px;
+  color: var(--color-text-2);
+}
+
+.demo-value {
+  margin-top: 12px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--color-text-2);
+  background: var(--color-fill-2);
+  border-radius: var(--border-radius-small);
+}
+
+.demo-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.mt-12px {
+  margin-top: 12px;
+}

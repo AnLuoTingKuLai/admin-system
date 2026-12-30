@@ -1,0 +1,835 @@
+{
+  "id": "5194098",
+  "name": "案例展示平台",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "7831920",
+      "name": "预存预警",
+      "font_class": "yujingxinxi",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "12541979",
+      "name": "结算管理",
+      "font_class": "jiesuan",
+      "unicode": "e61e",
+      "unicode_decimal": 58910
+    },
+    {
+      "icon_id": "19106996",
+      "name": "合作预警",
+      "font_class": "yujing",
+      "unicode": "e6de",
+      "unicode_decimal": 59102
+    },
+    {
+      "icon_id": "27876500",
+      "name": "合作订单",
+      "font_class": "dingdan3",
+      "unicode": "e673",
+      "unicode_decimal": 58995
+    },
+    {
+      "icon_id": "42542040",
+      "name": "合作策略",
+      "font_class": "erjicaidancelvepingtaigaojingcelve",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "31909187",
+      "name": "预存金预警数据",
+      "font_class": "yichangjiaoyi",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "46762263",
+      "name": "预存金预警数据",
+      "font_class": "icon_shujuyujing",
+      "unicode": "e920",
+      "unicode_decimal": 59680
+    },
+    {
+      "icon_id": "49000300",
+      "name": "预警方案",
+      "font_class": "yujingfangan-copy",
+      "unicode": "ea0d",
+      "unicode_decimal": 59917
+    },
+    {
+      "icon_id": "10270210",
+      "name": "合作方预存金",
+      "font_class": "yucunjinchongzhi",
+      "unicode": "e68a",
+      "unicode_decimal": 59018
+    },
+    {
+      "icon_id": "12026931",
+      "name": "预警数据",
+      "font_class": "xiangmuyujingshuju",
+      "unicode": "e6f6",
+      "unicode_decimal": 59126
+    },
+    {
+      "icon_id": "15102844",
+      "name": "合同管理",
+      "font_class": "hetongguanli",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "17343771",
+      "name": "合作方管理",
+      "font_class": "shanghuguanli",
+      "unicode": "e671",
+      "unicode_decimal": 58993
+    },
+    {
+      "icon_id": "24178195",
+      "name": "退款规则",
+      "font_class": "shuoming",
+      "unicode": "e826",
+      "unicode_decimal": 59430
+    },
+    {
+      "icon_id": "26422067",
+      "name": "补贴管理",
+      "font_class": "a-butiemingxiicon",
+      "unicode": "e6cd",
+      "unicode_decimal": 59085
+    },
+    {
+      "icon_id": "33684989",
+      "name": "保护价配置",
+      "font_class": "baojia",
+      "unicode": "e672",
+      "unicode_decimal": 58994
+    },
+    {
+      "icon_id": "36660475",
+      "name": "补贴订单",
+      "font_class": "butiefafangjiluchaxun",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "38437975",
+      "name": "结算方案管理",
+      "font_class": "fanganguanli",
+      "unicode": "e68d",
+      "unicode_decimal": 59021
+    },
+    {
+      "icon_id": "48915286",
+      "name": "合同累计校正",
+      "font_class": "hetongleixing-L-copy",
+      "unicode": "ea0c",
+      "unicode_decimal": 59916
+    },
+    {
+      "icon_id": "31924159",
+      "name": "错误码映射",
+      "font_class": "cuowumayingshechajian",
+      "unicode": "e61c",
+      "unicode_decimal": 58908
+    },
+    {
+      "icon_id": "37111467",
+      "name": "客户特殊费用",
+      "font_class": "qitafeiyong",
+      "unicode": "e824",
+      "unicode_decimal": 59428
+    },
+    {
+      "icon_id": "48877037",
+      "name": "销售管理",
+      "font_class": "xiaoshouguanli",
+      "unicode": "e66e",
+      "unicode_decimal": 58990
+    },
+    {
+      "icon_id": "48877039",
+      "name": "售后管理",
+      "font_class": "shouhouguanli",
+      "unicode": "e66f",
+      "unicode_decimal": 58991
+    },
+    {
+      "icon_id": "48877038",
+      "name": "渠道退票方案",
+      "font_class": "qudaotuipiaofangan",
+      "unicode": "e670",
+      "unicode_decimal": 58992
+    },
+    {
+      "icon_id": "48877034",
+      "name": "渠道管理",
+      "font_class": "qudaoguanli",
+      "unicode": "e66b",
+      "unicode_decimal": 58987
+    },
+    {
+      "icon_id": "48877036",
+      "name": "订单查询",
+      "font_class": "dingdanchaxun",
+      "unicode": "e66c",
+      "unicode_decimal": 58988
+    },
+    {
+      "icon_id": "48877035",
+      "name": "客服中心",
+      "font_class": "kefuzhongxin",
+      "unicode": "e66d",
+      "unicode_decimal": 58989
+    },
+    {
+      "icon_id": "48817772",
+      "name": "菜单-渠道预警数据",
+      "font_class": "caidan-qudaoyingyuanyujingshuju",
+      "unicode": "e667",
+      "unicode_decimal": 58983
+    },
+    {
+      "icon_id": "48817773",
+      "name": "菜单-资金池方案",
+      "font_class": "caidan-zijinchifangan",
+      "unicode": "e668",
+      "unicode_decimal": 58984
+    },
+    {
+      "icon_id": "48817774",
+      "name": "菜单-渠道预警方案",
+      "font_class": "caidan-qudaoyingyuanyujingfangan",
+      "unicode": "e669",
+      "unicode_decimal": 58985
+    },
+    {
+      "icon_id": "48817775",
+      "name": "菜单-资金池数据",
+      "font_class": "caidan-zijinchishuju",
+      "unicode": "e66a",
+      "unicode_decimal": 58986
+    },
+    {
+      "icon_id": "48785878",
+      "name": "菜单-数据中心",
+      "font_class": "caidan-shujuzhongxin",
+      "unicode": "e65f",
+      "unicode_decimal": 58975
+    },
+    {
+      "icon_id": "48785879",
+      "name": "菜单-通知模板",
+      "font_class": "caidan-tongzhimoban",
+      "unicode": "e660",
+      "unicode_decimal": 58976
+    },
+    {
+      "icon_id": "48785876",
+      "name": "菜单-数据分析",
+      "font_class": "caidan-shujufenxi",
+      "unicode": "e661",
+      "unicode_decimal": 58977
+    },
+    {
+      "icon_id": "48785883",
+      "name": "菜单-资金池预警",
+      "font_class": "caidan-zijinchiyujing",
+      "unicode": "e662",
+      "unicode_decimal": 58978
+    },
+    {
+      "icon_id": "48785880",
+      "name": "菜单-系统通知",
+      "font_class": "caidan-xitongtongzhi",
+      "unicode": "e663",
+      "unicode_decimal": 58979
+    },
+    {
+      "icon_id": "48785881",
+      "name": "菜单-预警管理",
+      "font_class": "caidan-yujingguanli",
+      "unicode": "e664",
+      "unicode_decimal": 58980
+    },
+    {
+      "icon_id": "48785882",
+      "name": "菜单-预警中心",
+      "font_class": "caidan-yujingzhongxin",
+      "unicode": "e665",
+      "unicode_decimal": 58981
+    },
+    {
+      "icon_id": "48785884",
+      "name": "菜单-资源设置",
+      "font_class": "caidan-ziyuanshezhi",
+      "unicode": "e666",
+      "unicode_decimal": 58982
+    },
+    {
+      "icon_id": "48785870",
+      "name": "菜单-监控分析",
+      "font_class": "caidan-jiankongfenxi",
+      "unicode": "e658",
+      "unicode_decimal": 58968
+    },
+    {
+      "icon_id": "48785871",
+      "name": "菜单-机器人管理",
+      "font_class": "caidan-jiqirenguanli",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "48785873",
+      "name": "菜单-渠道预警",
+      "font_class": "caidan-qudaoyingyuanyujing",
+      "unicode": "e65a",
+      "unicode_decimal": 58970
+    },
+    {
+      "icon_id": "48785872",
+      "name": "菜单-客服中心",
+      "font_class": "caidan-kefuzhongxin",
+      "unicode": "e65b",
+      "unicode_decimal": 58971
+    },
+    {
+      "icon_id": "48785875",
+      "name": "菜单-售后处理",
+      "font_class": "caidan-shouhouchuli",
+      "unicode": "e65c",
+      "unicode_decimal": 58972
+    },
+    {
+      "icon_id": "48785874",
+      "name": "菜单-手续费退款",
+      "font_class": "caidan-shouxufeituikuan",
+      "unicode": "e65d",
+      "unicode_decimal": 58973
+    },
+    {
+      "icon_id": "48785877",
+      "name": "菜单-售后管理",
+      "font_class": "caidan-shouhouguanli",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "48736432",
+      "name": "菜单-月账单",
+      "font_class": "caidan-yuezhangdan",
+      "unicode": "e653",
+      "unicode_decimal": 58963
+    },
+    {
+      "icon_id": "48736428",
+      "name": "菜单-订单管理",
+      "font_class": "caidan-dingdanguanli",
+      "unicode": "e654",
+      "unicode_decimal": 58964
+    },
+    {
+      "icon_id": "48736431",
+      "name": "菜单-账号管理",
+      "font_class": "caidan-zhanghaoguanli",
+      "unicode": "e655",
+      "unicode_decimal": 58965
+    },
+    {
+      "icon_id": "48736430",
+      "name": "菜单-渠道订单",
+      "font_class": "caidan-qudaodingdan",
+      "unicode": "e656",
+      "unicode_decimal": 58966
+    },
+    {
+      "icon_id": "48736429",
+      "name": "菜单-对账管理",
+      "font_class": "caidan-duizhangguanli",
+      "unicode": "e657",
+      "unicode_decimal": 58967
+    },
+    {
+      "icon_id": "48678860",
+      "name": "菜单-特殊结算",
+      "font_class": "caidan-teshujiesuan",
+      "unicode": "e652",
+      "unicode_decimal": 58962
+    },
+    {
+      "icon_id": "48678861",
+      "name": "菜单-客户特殊结算",
+      "font_class": "caidan-kehuteshujiesuan",
+      "unicode": "e651",
+      "unicode_decimal": 58961
+    },
+    {
+      "icon_id": "48408037",
+      "name": "菜单_渠道列表",
+      "font_class": "caidan_qudaoliebiao",
+      "unicode": "e64c",
+      "unicode_decimal": 58956
+    },
+    {
+      "icon_id": "48408035",
+      "name": "菜单_定价方案",
+      "font_class": "caidan_dingjiafangan",
+      "unicode": "e64d",
+      "unicode_decimal": 58957
+    },
+    {
+      "icon_id": "48408036",
+      "name": "菜单_渠道管理",
+      "font_class": "caidan_qudaoguanli",
+      "unicode": "e64e",
+      "unicode_decimal": 58958
+    },
+    {
+      "icon_id": "48408034",
+      "name": "菜单_定价组",
+      "font_class": "caidan_dingjiazu",
+      "unicode": "e64f",
+      "unicode_decimal": 58959
+    },
+    {
+      "icon_id": "48408033",
+      "name": "菜单_渠道计划",
+      "font_class": "caidan_qudaopaiqi",
+      "unicode": "e650",
+      "unicode_decimal": 58960
+    },
+    {
+      "icon_id": "48179496",
+      "name": "菜单_角色设置",
+      "font_class": "caidan_jiaoseshezhi",
+      "unicode": "e647",
+      "unicode_decimal": 58951
+    },
+    {
+      "icon_id": "48179491",
+      "name": "菜单_发起审批",
+      "font_class": "caidan_faqishenpi",
+      "unicode": "e648",
+      "unicode_decimal": 58952
+    },
+    {
+      "icon_id": "48179495",
+      "name": "菜单_接口列表",
+      "font_class": "caidan_jiekouyingyuan",
+      "unicode": "e649",
+      "unicode_decimal": 58953
+    },
+    {
+      "icon_id": "48179493",
+      "name": "菜单_公司规则方案",
+      "font_class": "caidan_gongsiguizefangan",
+      "unicode": "e64a",
+      "unicode_decimal": 58954
+    },
+    {
+      "icon_id": "48179492",
+      "name": "菜单_公共资源",
+      "font_class": "caidan_gonggongziyuan",
+      "unicode": "e64b",
+      "unicode_decimal": 58955
+    },
+    {
+      "icon_id": "48179520",
+      "name": "菜单_资金管理",
+      "font_class": "caidan_zijinguanli",
+      "unicode": "e635",
+      "unicode_decimal": 58933
+    },
+    {
+      "icon_id": "48179519",
+      "name": "菜单_部门管理",
+      "font_class": "caidan_bumenguanli",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "48179501",
+      "name": "菜单_基础设置",
+      "font_class": "caidan_jichushezhi",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "48179513",
+      "name": "菜单_用户管理",
+      "font_class": "caidan_yonghuguanli",
+      "unicode": "e638",
+      "unicode_decimal": 58936
+    },
+    {
+      "icon_id": "48179516",
+      "name": "菜单_城市管理",
+      "font_class": "caidan_chengshiguanli",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "48179511",
+      "name": "菜单_客户列表",
+      "font_class": "caidan_kehuliebiao",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "48179512",
+      "name": "菜单_审批中心",
+      "font_class": "caidan_shenpizhongxin",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "48179506",
+      "name": "菜单_下载中心",
+      "font_class": "caidan_xiazaizhongxin",
+      "unicode": "e63c",
+      "unicode_decimal": 58940
+    },
+    {
+      "icon_id": "48179508",
+      "name": "菜单_投资管理",
+      "font_class": "caidan_yingtouguanli",
+      "unicode": "e63d",
+      "unicode_decimal": 58941
+    },
+    {
+      "icon_id": "48179499",
+      "name": "菜单_合同管理",
+      "font_class": "caidan_hetongguanli",
+      "unicode": "e63e",
+      "unicode_decimal": 58942
+    },
+    {
+      "icon_id": "48179509",
+      "name": "菜单_平台日志",
+      "font_class": "caidan_pingtairizhi",
+      "unicode": "e63f",
+      "unicode_decimal": 58943
+    },
+    {
+      "icon_id": "48179498",
+      "name": "菜单_客户管理",
+      "font_class": "caidan_kehuguanli",
+      "unicode": "e640",
+      "unicode_decimal": 58944
+    },
+    {
+      "icon_id": "48179510",
+      "name": "菜单_门店列表",
+      "font_class": "caidan_yingyuanliebiao",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "48179504",
+      "name": "菜单_产品列表",
+      "font_class": "caidan_piaoyuanchanpin",
+      "unicode": "e642",
+      "unicode_decimal": 58946
+    },
+    {
+      "icon_id": "48179502",
+      "name": "菜单_合同列表",
+      "font_class": "caidan_hetongliebiao",
+      "unicode": "e643",
+      "unicode_decimal": 58947
+    },
+    {
+      "icon_id": "48179497",
+      "name": "菜单_规则配置",
+      "font_class": "caidan_guizepeizhi",
+      "unicode": "e644",
+      "unicode_decimal": 58948
+    },
+    {
+      "icon_id": "48179494",
+      "name": "菜单_工作台",
+      "font_class": "caidan_gongzuotai",
+      "unicode": "e645",
+      "unicode_decimal": 58949
+    },
+    {
+      "icon_id": "48179505",
+      "name": "菜单_审批处理",
+      "font_class": "caidan_shenpichuli",
+      "unicode": "e646",
+      "unicode_decimal": 58950
+    },
+    {
+      "icon_id": "48179530",
+      "name": "菜单_OA通道管理",
+      "font_class": "caidan_OAtongdaoguanli",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "48179528",
+      "name": "菜单_内容管理",
+      "font_class": "caidan_yingpianguanli",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "48179532",
+      "name": "菜单_资源设置",
+      "font_class": "caidan_ziyuanshezhi",
+      "unicode": "e627",
+      "unicode_decimal": 58919
+    },
+    {
+      "icon_id": "48179531",
+      "name": "菜单_财务中心",
+      "font_class": "caidan_caiwuzhongxin",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "48179521",
+      "name": "菜单_销售出单",
+      "font_class": "caidan_xiaoshouchudan",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "48179527",
+      "name": "菜单_门店分组",
+      "font_class": "caidan_yingyuanfenzu",
+      "unicode": "e62a",
+      "unicode_decimal": 58922
+    },
+    {
+      "icon_id": "48179526",
+      "name": "菜单_合作管理",
+      "font_class": "caidan_gongyingguanli",
+      "unicode": "e621",
+      "unicode_decimal": 58913
+    },
+    {
+      "icon_id": "48179525",
+      "name": "菜单_厅型管理",
+      "font_class": "caidan_yingtingleixing",
+      "unicode": "e62b",
+      "unicode_decimal": 58923
+    },
+    {
+      "icon_id": "48179515",
+      "name": "菜单_审批流管理",
+      "font_class": "caidan_shenpiliuguanli",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "48179523",
+      "name": "菜单_数据优先级",
+      "font_class": "caidan_shujuyouxianji",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "48179514",
+      "name": "菜单_客户资金池",
+      "font_class": "caidan_kehuzijinchi",
+      "unicode": "e62d",
+      "unicode_decimal": 58925
+    },
+    {
+      "icon_id": "48179524",
+      "name": "菜单_产品计划",
+      "font_class": "caidan_chanpinpaiqi",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    },
+    {
+      "icon_id": "48179522",
+      "name": "菜单_货源管理",
+      "font_class": "caidan_piaoyuanguanli",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "48179503",
+      "name": "菜单_接口管理",
+      "font_class": "caidan_jiekouguanli",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "48179518",
+      "name": "菜单_计划管理",
+      "font_class": "caidan_paiqiguanli",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "48179500",
+      "name": "菜单_合作运营",
+      "font_class": "caidan_gongyingyunying",
+      "unicode": "e632",
+      "unicode_decimal": 58930
+    },
+    {
+      "icon_id": "48179507",
+      "name": "菜单_平台账号",
+      "font_class": "caidan_pingtaizhanghao",
+      "unicode": "e633",
+      "unicode_decimal": 58931
+    },
+    {
+      "icon_id": "48179517",
+      "name": "菜单_接口分组",
+      "font_class": "caidan_jiekoufenzu",
+      "unicode": "e634",
+      "unicode_decimal": 58932
+    },
+    {
+      "icon_id": "48179533",
+      "name": "菜单_价格对比",
+      "font_class": "caidan_bijiaguanli",
+      "unicode": "e623",
+      "unicode_decimal": 58915
+    },
+    {
+      "icon_id": "48179529",
+      "name": "菜单_菜单配置",
+      "font_class": "caidan_caidanpeizhi",
+      "unicode": "e624",
+      "unicode_decimal": 58916
+    },
+    {
+      "icon_id": "47833976",
+      "name": "开始",
+      "font_class": "kaishi",
+      "unicode": "ea0a",
+      "unicode_decimal": 59914
+    },
+    {
+      "icon_id": "47833846",
+      "name": "发起验收",
+      "font_class": "faqiyanshou",
+      "unicode": "ea06",
+      "unicode_decimal": 59910
+    },
+    {
+      "icon_id": "47833845",
+      "name": "抄送",
+      "font_class": "chaosong",
+      "unicode": "ea07",
+      "unicode_decimal": 59911
+    },
+    {
+      "icon_id": "47833841",
+      "name": "结束",
+      "font_class": "jieshu",
+      "unicode": "ea0b",
+      "unicode_decimal": 59915
+    },
+    {
+      "icon_id": "47829266",
+      "name": "删除",
+      "font_class": "shanchu",
+      "unicode": "ea01",
+      "unicode_decimal": 59905
+    },
+    {
+      "icon_id": "47829265",
+      "name": "账号",
+      "font_class": "zhanghao",
+      "unicode": "ea02",
+      "unicode_decimal": 59906
+    },
+    {
+      "icon_id": "47829261",
+      "name": "密码",
+      "font_class": "mima",
+      "unicode": "ea03",
+      "unicode_decimal": 59907
+    },
+    {
+      "icon_id": "47829262",
+      "name": "本月已处理",
+      "font_class": "benyueyichuli",
+      "unicode": "ea04",
+      "unicode_decimal": 59908
+    },
+    {
+      "icon_id": "47829260",
+      "name": "抄送我",
+      "font_class": "chaosongwo",
+      "unicode": "ea05",
+      "unicode_decimal": 59909
+    },
+    {
+      "icon_id": "47829273",
+      "name": "通知",
+      "font_class": "tongzhi",
+      "unicode": "e9f9",
+      "unicode_decimal": 59897
+    },
+    {
+      "icon_id": "47829271",
+      "name": "帮助",
+      "font_class": "bangzhu",
+      "unicode": "e9f8",
+      "unicode_decimal": 59896
+    },
+    {
+      "icon_id": "47829272",
+      "name": "资源配置",
+      "font_class": "ziyuanpeizhi",
+      "unicode": "e9fa",
+      "unicode_decimal": 59898
+    },
+    {
+      "icon_id": "47829264",
+      "name": "阿里钉钉",
+      "font_class": "alidingding",
+      "unicode": "e9fb",
+      "unicode_decimal": 59899
+    },
+    {
+      "icon_id": "47829270",
+      "name": "编辑",
+      "font_class": "bianji",
+      "unicode": "e9fc",
+      "unicode_decimal": 59900
+    },
+    {
+      "icon_id": "47829263",
+      "name": "搜索",
+      "font_class": "sousuo",
+      "unicode": "e9fd",
+      "unicode_decimal": 59901
+    },
+    {
+      "icon_id": "47829267",
+      "name": "工作台未选中2",
+      "font_class": "gongzuotaiweixuanzhong2",
+      "unicode": "e9fe",
+      "unicode_decimal": 59902
+    },
+    {
+      "icon_id": "47829269",
+      "name": "待审核",
+      "font_class": "daishenhe",
+      "unicode": "e9ff",
+      "unicode_decimal": 59903
+    },
+    {
+      "icon_id": "47829268",
+      "name": "我发起",
+      "font_class": "wofaqi",
+      "unicode": "ea00",
+      "unicode_decimal": 59904
+    }
+  ]
+}

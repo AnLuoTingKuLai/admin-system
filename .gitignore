@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+# CodeGraph 本地代码索引（库、守护进程等），不入库
+.codegraph/
+**/.codegraph/
+.playwright-mcp/
+# Apifox CLI 本地配置，不入库
+.apifox/
+**/.apifox/
+
+build/json/.eslintrc-auto-import.json
+src/types/auto-imports.d.ts
+
+.kimi-code/
+tmp-xlsx/
+.gemini/
+docs/
+.tmp-yx/
+.apifox-tpl/
+# 个人使用的本地技能，不提交团队
+.agents/skills/
+skills-lock.json
+opencode.json
+.tmp-apifox/
