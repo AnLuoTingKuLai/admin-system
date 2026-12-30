@@ -2,7 +2,7 @@
 
 案例展示平台
 
-对接后端 [python-system](https://github.com/AnLuoTingKuLai/python-system)，默认接口地址为 `http://127.0.0.1:8000`。
+对接后端 [python-system](https://github.com/AnLuoTingKuLai/admin-python)，默认接口地址为 `http://127.0.0.1:8000`。
 
 ## node版本 && yarn 版本
   * node >= 20.19.1
