@@ -3,6 +3,7 @@ import type { PermissionTreeNode } from '@/api/types/authApi';
 import type { AppState, PermitMenu, PermitMap } from './types';
 import type { Router, RouteRecordNormalized, RouteRecordRaw } from 'vue-router';
 import { cloneDeep } from 'lodash-es';
+import { DEFAULT_MENU_ICON } from '@/router/config';
 import { appRoutes, hiddenMenuCodes } from '@/router';
 import iconfontJson from '@/assets/iconfont/iconfont.json';
 import { routeCodeMap } from '@/router/utils/routeCodeMap';
@@ -10,9 +11,9 @@ import { flattenRoutes } from '@/router/utils/flattenRoutes';
 import { filterHiddenMenuTree } from '@/router/utils/hideInMenu';
 import { orderRoutesByPermitTree } from '@/router/utils/orderRoutesByPermitTree';
 
-/** 按路由 code / meta 解析 iconfont 类名 */
+/** 按路由 meta 解析 iconfont 类名；未配置时回退默认菜单图标 */
 const resolveMenuIcon = (code: string, metaIcon?: string): string =>
-  metaIcon || '';
+  metaIcon || DEFAULT_MENU_ICON;
 
 /** 本地 iconfont 可渲染的类名集合（icon- 前缀 + font_class） */
 const AVAILABLE_ICON_CLASSES = new Set(

@@ -1,20 +1,27 @@
 <template>
-  <!-- 订单查询 -->
-  <!-- 占位内容：展示当前菜单名称，后续承载订单查询功能 -->
+  <!-- 订单查询页：输入订单相关问题并调用 /ai/query_order -->
   <AdMainContent>
-    <div class="orderQueryPage">订单查询</div>
+    <AdPageHeader title="订单查询" />
+    <AgentTaskRunner
+      endpoint="/ai/query_order"
+      description="缺订单号时由后端追问。"
+      :default-content="ORDER_EXAMPLE_CONTENT"
+      :submit-task="postAiQueryOrder"
+    />
   </AdMainContent>
 </template>
 
 <script setup lang="ts">
 /**
- * 订单查询页面：练习案例下订单查询的路由占位页。
+ * 订单查询页：复用 AgentTaskRunner，固定调用 POST /ai/query_order。
  */
-defineOptions({ name: 'OrderQuery' });
-</script>
+import { postAiQueryOrder } from '@/api/modules/aiApi';
+import AgentTaskRunner from '../components/agentTaskRunner/index.vue';
 
-<style scoped lang="less">
-.orderQueryPage {
-  min-height: 100%;
-}
-</style>
+defineOptions({ name: 'OrderQuery' });
+
+// ====== 常量 / 配置 ======
+
+/** 订单查询默认示例 */
+const ORDER_EXAMPLE_CONTENT = '帮我查一下订单 ORD-1001 现在什么状态？有没有发货？';
+</script>

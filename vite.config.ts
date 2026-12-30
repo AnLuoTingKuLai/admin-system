@@ -94,7 +94,12 @@ export default defineConfig(({ mode }) => mergeConfig({
       strict: true
     },
     proxy: {
-      '/api': { target: 'http://127.0.0.1:8000/', changeOrigin: true }
+      // 开发态请求 /api/*，转发前去掉 /api，对齐 python-system 的 /ai/* 路径
+      '/api': {
+        target: 'http://127.0.0.1:8000/',
+        changeOrigin: true,
+        rewrite: (path: string) => path.replace(/^\/api/, '')
+      }
 
     }
   },

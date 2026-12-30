@@ -14,10 +14,10 @@
       </span>
     </template>
     <template #icon>
+      <!-- 目录图标：未配置时回退默认菜单图标 -->
       <i
-        v-if="item?.icon"
         class="iconfont layoutSiderMenuItem__icon"
-        :class="item.icon"
+        :class="menuIcon"
       />
     </template>
 
@@ -46,10 +46,10 @@
       </span>
     </a-tooltip>
     <template #icon>
+      <!-- 叶子菜单图标：未配置时回退默认菜单图标 -->
       <i
-        v-if="item?.icon"
         class="iconfont layoutSiderMenuItem__icon"
-        :class="item.icon"
+        :class="menuIcon"
       />
     </template>
   </a-menu-item>
@@ -61,14 +61,20 @@
  * 对外：props.item、emit('select')。
  */
 import type { PermitMenu } from '@/store/modules/app/types';
+import { DEFAULT_MENU_ICON } from '@/router/config';
 
-defineProps<{
+const props = defineProps<{
   item: PermitMenu;
 }>();
 
 const emits = defineEmits<{
   select: [item: PermitMenu];
 }>();
+
+// ====== 状态 ======
+
+// 当前节点展示图标：路由/权限树未配 icon 时用默认菜单图标，保证折叠侧栏仍有标识
+const menuIcon = computed(() => props.item.icon || DEFAULT_MENU_ICON);
 
 const onSelect = (item: PermitMenu) => {
   emits('select', item);

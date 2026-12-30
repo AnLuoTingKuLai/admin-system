@@ -13,11 +13,17 @@
       :style="panelStyle"
     >
       <div class="sider-content">
-        <!-- 顶部折叠开关：logo 资源已不存在，仅保留点击折叠 -->
+        <!-- 顶部 logo：点击折叠侧栏；展开时完整展示，折叠时裁成方形图标 -->
         <div
           class="sider-logo"
+          :class="{ 'sider-logo-collapsed': collapsed }"
           @click="toggleCollapsed"
         >
+          <img
+            class="sider-logo__img"
+            :src="logoUrl"
+            alt="案例展示平台"
+          >
         </div>
         <a-menu
           v-model:collapsed="collapsed"
@@ -49,6 +55,7 @@
 <script setup lang="ts">
 import type { PermitMenu } from '@/store/modules/app/types';
 import { IconLeft, IconRight } from '@arco-design/web-vue/es/icon';
+import logoUrl from '@/assets/images/logo.png';
 import { useAppStore, useSettingStore } from '@/store';
 import MenuItem from './MenuItem.vue';
 
@@ -197,11 +204,23 @@ onBeforeUnmount(() => {
       background: var(--color-fill-2);
     }
 
-    &__img {
-      width: 24px;
-      height: 24px;
+    .sider-logo__img {
+      width: auto;
+      max-width: 100%;
+      height: 36px;
       object-fit: contain;
       flex-shrink: 0;
+    }
+
+    &.sider-logo-collapsed {
+      padding: 0 8px;
+
+      .sider-logo__img {
+        width: 32px;
+        height: 32px;
+        object-fit: cover;
+        object-position: center 28%;
+      }
     }
   }
 
